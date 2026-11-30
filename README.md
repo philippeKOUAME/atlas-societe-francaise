@@ -10,9 +10,10 @@ Formation indépendante de niveau expert conçue pour un parcours autonome en sc
 | --- | --- |
 | 01. Anatomie générale de la société française | **Rédigée et approfondie** — 20 notions principales, compléments analytiques, cas, simulateur et questionnaire |
 | 02. Construction historique de l’identité française | **Rédigée** — 21 séquences, chronologie, références et quiz corrigé |
-| 03–104 | Programme structuré ; **cours non encore rédigés** |
+| 03. Héritage monarchique et révolutionnaire | **Rédigée** — 22 séquences, chronologie, références, 12 questions corrigées |
+| 04–104 | Programme structuré ; **cours non encore rédigés** |
 
-Les autres séances restent explicitement marquées « À rédiger ». Ce projet n'affirme pas que 104 cours approfondis sont déjà disponibles. Les séances publiées doivent conserver une longueur suffisante, des exemples, des références et un contrôle méthodologique.
+Les autres séances restent explicitement marquées « À rédiger ». Ce projet n'affirme pas que 104 cours approfondis sont déjà disponibles. Le premier cycle de trois séances est disponible. Les séances publiées doivent conserver une longueur suffisante, des exemples, des références et un contrôle méthodologique.
 
 ## Interface
 
@@ -25,7 +26,7 @@ Les autres séances restent explicitement marquées « À rédiger ». Ce projet
 
 ## Publication
 
-GitHub Pages est déployé automatiquement depuis `main` via `.github/workflows/pages.yml`. Le workflow vérifie la syntaxe JavaScript des scripts avant publication. Le fichier `index.html` contient l'interface et la séance 1 ; `course2.js` contient la séance 2.
+GitHub Pages est déployé automatiquement depuis `main` via `.github/workflows/pages.yml`. Le workflow vérifie la syntaxe JavaScript des scripts avant publication. Le fichier `index.html` contient l'interface et la séance 1 ; `course2.js` contient la séance 2 ; `course3.js` contient la séance 3.
 
 Dans GitHub : **Settings → Pages → Build and deployment → GitHub Actions**. Les mises à jour de la branche `main` provoquent un nouveau déploiement.
 
