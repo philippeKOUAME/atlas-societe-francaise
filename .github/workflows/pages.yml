@@ -23,6 +23,12 @@ jobs:
     steps:
       - name: Récupérer le dépôt
         uses: actions/checkout@v4
+      - name: Vérifier les scripts du MOOC
+        run: |
+          node --check course2.js
+          python3 -c "from pathlib import Path; s=Path('index.html').read_text(); Path('/tmp/atlas-inline.js').write_text(s.split('<script>')[1].split('</script>')[0])"
+          node --check /tmp/atlas-inline.js
+          python3 -c "from pathlib import Path; s=Path('index.html').read_text(); assert 'course2.js' in s and '104' in s; assert 'renderSecondLesson' in s"
       - name: Configurer GitHub Pages
         uses: actions/configure-pages@v5
       - name: Charger le site statique
