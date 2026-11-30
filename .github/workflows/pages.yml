@@ -28,6 +28,7 @@ jobs:
           node --check course2.js
           node --check course3.js
           node --check expanded-courses.js
+          node -e "const fs=require('fs');const vm=require('vm');const ctx={};vm.createContext(ctx);vm.runInContext(fs.readFileSync('expanded-courses.js','utf8')+';globalThis.coverage=[atlasTopics.length,atlasDomains.length,atlasMethod.length,atlasTopics.every((t,i)=>Number(t[0])===i+4&&t.length===5)]',ctx);const [n,d,m,valid]=ctx.coverage;if(n!==101||d!==12||m<10||!valid)process.exit(1);console.log('Catalogue vérifié :',n+3,'séances,',d,'domaines et',m,'grilles pédagogiques')"
           python3 -c "from pathlib import Path; s=Path('index.html').read_text(); Path('/tmp/atlas-inline.js').write_text(s.split('<script>')[1].split('</script>')[0])"
           node --check /tmp/atlas-inline.js
           python3 -c "from pathlib import Path; s=Path('index.html').read_text(); assert 'course2.js' in s and 'course3.js' in s and 'expanded-courses.js' in s and '104' in s; assert 'renderSecondLesson' in s"
