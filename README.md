@@ -1,53 +1,53 @@
 # ATLAS — Comprendre la société française
 
-**Accès public :** https://philippekouame.github.io/atlas-societe-francaise/
+**Plateforme en ligne :** https://philippekouame.github.io/atlas-societe-francaise/
 
-Formation indépendante de niveau expert conçue pour un parcours autonome en sciences sociales : **104 séances, 12 modules, trois séances par semaine à la demande**.
+Formation indépendante de sociologie, démographie, histoire, économie et science politique. **104 séances dans 12 modules, trois séances par semaine, à la demande**.
 
-## État des contenus au 30 novembre 2026
+## Couverture éditoriale réelle
 
-| Séances | Statut pédagogique |
+| Séances | État au 30 novembre 2026 |
 | --- | --- |
-| 01. Anatomie générale de la société française | **Rédigée et approfondie** — 20 notions principales, compléments analytiques, cas, simulateur et questionnaire |
-| 02. Construction historique de l’identité française | **Rédigée** — 21 séquences, chronologie, références et quiz corrigé |
-| 03. Héritage monarchique et révolutionnaire | **Rédigée** — 22 séquences, chronologie, références, 12 questions corrigées |
-| 04–104 | Programme structuré ; **cours non encore rédigés** |
+| 1 — Anatomie générale de la société française | Cours approfondi et illustré, études de cas, méthodes et évaluation |
+| 2 — Construction historique de l'identité française | Cours développé, 21 séquences, chronologie et 12 questions corrigées |
+| 3 — Héritage monarchique et révolutionnaire | Cours développé, 22 séquences, chronologie et 12 questions corrigées |
+| **4 à 104** | **101 dossiers de synthèse structurés** : 15 chapitres, concepts propres au sujet, cas fictif, débat, méthode et 8 questions corrigées |
 
-Les autres séances restent explicitement marquées « À rédiger ». Ce projet n'affirme pas que 104 cours approfondis sont déjà disponibles. Le premier cycle de trois séances est disponible. Les séances publiées doivent conserver une longueur suffisante, des exemples, des références et un contrôle méthodologique.
+**Limite importante :** les 101 dossiers ont un socle pédagogique exploitable, mais ils **n'atteignent pas encore tous** le niveau de densité, les bibliographies spécialisées et la documentation statistique attendus d'un cours expert de 3 500 à 5 000 mots. Les chapitres méthodologiques transversaux réutilisent un cadre commun ; ils ne sont pas 101 monographies intégralement originales. Le site affiche cette différence clairement. Il serait inexact de présenter l'ensemble comme 104 cours universitaires définitivement finalisés.
 
-## Interface
+## Fonctionnalités
 
-- Accueil éditorial et navigation adaptée aux écrans mobiles.
-- Catalogue filtrable en 12 modules.
-- Lecteur de cours avec sommaire cliquable, schémas et tableaux.
-- Quiz interactifs avec corrections argumentées.
-- Carnet de notes, résultats et progression enregistrés localement.
-- Export/import JSON des données de l'utilisateur.
+- Tableau de bord, catalogue consultable et recherche.
+- 104 accès aux séances, organisées en 12 modules.
+- Lecteur de cours avec sommaire cliquable, schémas conceptuels et, pour les cours fondateurs, une chronologie ou un simulateur.
+- Évaluations corrigées, notes libres et suivi de progression.
+- Export/import JSON des progrès et des notes.
+- Navigation responsive pour iPhone, tablettes et ordinateurs.
 
-## Publication
+## Organisation technique
 
-GitHub Pages est déployé automatiquement depuis `main` via `.github/workflows/pages.yml`. Le workflow vérifie la syntaxe JavaScript des scripts avant publication. Le fichier `index.html` contient l'interface et la séance 1 ; `course2.js` contient la séance 2 ; `course3.js` contient la séance 3.
+Site statique HTML/CSS/JavaScript sans serveur, clé API ou installation de dépendances.
 
-Dans GitHub : **Settings → Pages → Build and deployment → GitHub Actions**. Les mises à jour de la branche `main` provoquent un nouveau déploiement.
+- `index.html` : interface, catalogue, séance 1.
+- `course2.js`, `course3.js` : séances 2 et 3.
+- `expanded-courses.js` : 101 dossiers thématiques.
+- `expanded-courses.css` : mise en forme des dossiers.
+- `.github/workflows/pages.yml` : contrôle syntaxique JavaScript et déploiement GitHub Pages.
 
-## Confidentialité et persistance
+Dans **Settings → Pages**, conserver **GitHub Actions** comme source. Une mise à jour de la branche `main` déclenche le déploiement automatique.
 
-Les notes, résultats et cours terminés sont enregistrés **uniquement dans le navigateur** (`localStorage`). Ils ne sont pas publiés sur GitHub et ne sont pas synchronisés automatiquement entre appareils. Utiliser l'export JSON pour sauvegarder ou transférer la progression. Un changement de navigateur, la navigation privée ou l'effacement des données locales peuvent faire perdre l'état enregistré.
+## Confidentialité
 
-## Rigueur scientifique
+Progression, notes et scores sont conservés dans le navigateur (`localStorage`). Aucune synchronisation multiappareil automatique et aucun compte n'est nécessaire. Pour changer d'appareil, utiliser l'export/import JSON. Ne pas conserver des données sensibles dans les notes d'un appareil partagé.
 
-- Distinguer statistiques officielles, estimations, idéaux-types et exemples fictifs.
-- Date, champ géographique, définition et année de référence doivent accompagner toute statistique quantitative récente.
-- Croiser les données de l'Insee, Ined, Dares, Drees, CREDOC, CEVIPOF et les publications de recherche.
-- Les sources institutionnelles sont des points d'accès ; elles ne constituent pas une citation précise d'une série statistique.
-- Identifier les débats et les désaccords scientifiques, sans les confondre avec des faits établis.
-- Ne pas présenter les catégories socioprofessionnelles comme des prédictions de comportements individuels.
+## Exigences scientifiques et prochaine phase de consolidation
 
-## Technologies
+Pour chaque séance, l'objectif final demeure : un texte réellement spécialisé d'environ **3 500 à 5 000 mots**, des graphiques fondés sur des données vérifiées, des sources précises avec auteur/date/périmètre, des controverses académiques étayées, une bibliographie spécifique, des études de cas et une évaluation argumentée.
 
-Site statique HTML/CSS/JavaScript sans clé API, compte obligatoire ni outil de compilation. Pour l'amélioration de la typographie, les polices Google Fonts sont chargées lorsque le réseau le permet ; le site conserve des polices de secours hors connexion. Aucun cookie publicitaire ni script analytique n'est intégré.
+Les données récentes ne doivent pas être inventées. Les exemples fictifs sont annoncés. Les liens génériques vers des institutions dans les dossiers 4–104 constituent **des pistes de recherche**, et non la preuve chiffrée d'un résultat. Les généralisations concernant les groupes sociaux doivent être contrôlées.
 
-## Maintenance
+Organismes utiles : [Insee](https://www.insee.fr), [Ined](https://www.ined.fr), [Dares](https://dares.travail-emploi.gouv.fr), [Drees](https://drees.solidarites-sante.gouv.fr), [Crédoc](https://www.credoc.fr), [CEVIPOF](https://www.sciencespo.fr/cevipof/fr/), [Cairn](https://shs.cairn.info).
 
-Tester les interactions essentielles après chaque publication : navigation iPhone, retour au catalogue, menu, quiz, calculatrice, validation de la progression, export/import et affichage des sources.
+## Contrôles
 
+Le workflow vérifie la syntaxe des scripts avant publication. Cela ne remplace pas un test complet en navigateur sur les 104 pages et sur iPhone.
